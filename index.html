@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소프트웨어공학 코넬 노트 — 기술사 메타인지 학습</title>
+<meta name="description" content="기술사 수준 소프트웨어공학(개발 프로세스·관리, 분석·설계·아키텍처, 품질·테스트·운영)을 코넬 노트로 정리하고, 예측·회상·채점·보정·간격 복습으로 스스로 점검하는 학습 사이트">
+<meta name="theme-color" content="#8250df">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%238250df'/%3E%3Cpath d='M18 14h28v36H18z' fill='none' stroke='white' stroke-width='4'/%3E%3Cpath d='M28 14v36M18 40h28' stroke='white' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  (function () {
+    try {
+      var s = JSON.parse(localStorage.getItem('swe-v1') || '{}');
+      var t = s.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', t);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="logo" aria-hidden="true">▤</span>
+    <span>소프트웨어공학 코넬 노트</span>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#/" data-nav="home">홈</a>
+    <a href="#/list" data-nav="list">주제</a>
+    <a href="#/review" data-nav="review">복습 <span class="badge" id="dueBadge" hidden></span></a>
+    <a href="#/meta" data-nav="meta">메타인지</a>
+    <a href="#/guide" data-nav="guide">사용법</a>
+  </nav>
+  <button class="icon-btn" id="themeBtn" type="button" aria-label="다크 모드 전환" title="다크 모드 전환">◐</button>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="foot">
+  학습 기록은 이 브라우저(localStorage)에만 저장됩니다. 기기를 옮길 때는 <a href="#/meta">메타인지</a> 화면에서 내보내기·가져오기를 쓰세요.
+</footer>
+<script src="js/data-pm-1.js"></script>
+<script src="js/data-pm-2.js"></script>
+<script src="js/data-pm-3.js"></script>
+<script src="js/data-ad-1.js"></script>
+<script src="js/data-ad-2.js"></script>
+<script src="js/data-ad-3.js"></script>
+<script src="js/data-qa-1.js"></script>
+<script src="js/data-qa-2.js"></script>
+<script src="js/data-qa-3.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
